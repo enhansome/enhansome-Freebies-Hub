@@ -16,7 +16,7 @@
             "language": "JavaScript",
             "license": "CC0-1.0",
             "last_commit": "2026-11-29T01:03:06Z",
-            "open_issues": 1053,
+            "open_issues": 1056,
             "owner": "simple-icons",
             "repo": "simple-icons",
             "stars": 26302,
@@ -60,7 +60,7 @@
             "open_issues": 6,
             "owner": "tailwindlabs",
             "repo": "heroicons",
-            "stars": 23933,
+            "stars": 23937,
             "topics": []
           },
           "first_seen": "2026-08-28T21:32:04.465Z"
@@ -81,7 +81,7 @@
             "open_issues": 92,
             "owner": "ionic-team",
             "repo": "ionicons",
-            "stars": 18273,
+            "stars": 18274,
             "topics": [
               "icon-pack",
               "icons",
@@ -138,7 +138,7 @@
             "open_issues": 506,
             "owner": "twbs",
             "repo": "icons",
-            "stars": 8196,
+            "stars": 8197,
             "topics": [
               "bootstrap",
               "font",
@@ -167,7 +167,7 @@
             "open_issues": 159,
             "owner": "iconoir-icons",
             "repo": "iconoir",
-            "stars": 4704,
+            "stars": 4711,
             "topics": [
               "css",
               "figma",
@@ -236,7 +236,7 @@
             "open_issues": 17,
             "owner": "catchspider2002",
             "repo": "svelte-svg-patterns",
-            "stars": 754,
+            "stars": 755,
             "topics": [
               "patterns",
               "sapper",
@@ -261,11 +261,11 @@
             "id": 768276429,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T08:18:45Z",
-            "open_issues": 14,
+            "last_commit": "2026-11-30T09:04:59Z",
+            "open_issues": 12,
             "owner": "0xa3k5",
             "repo": "web3icons",
-            "stars": 298,
+            "stars": 299,
             "topics": [
               "blockchain",
               "chain",
@@ -374,7 +374,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:34:37.526Z",
+    "last_updated": "2026-12-01T00:24:30.696Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of some super-useful but not-so-popular websites which offer FREE downloadables like images, vectors, videos, music, templates etc.",
@@ -383,7 +383,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-03T18:16:26Z",
-      "open_issues": 8,
+      "open_issues": 9,
       "owner": "zcraber",
       "repo": "Freebies-Hub",
       "stars": 268,
