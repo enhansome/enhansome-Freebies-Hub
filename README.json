@@ -15,11 +15,11 @@
             "id": 6720403,
             "language": "JavaScript",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-29T01:03:06Z",
-            "open_issues": 1056,
+            "last_commit": "2026-12-01T15:59:10Z",
+            "open_issues": 1051,
             "owner": "simple-icons",
             "repo": "simple-icons",
-            "stars": 26302,
+            "stars": 26315,
             "topics": [
               "brand",
               "brand-assets",
@@ -60,7 +60,7 @@
             "open_issues": 6,
             "owner": "tailwindlabs",
             "repo": "heroicons",
-            "stars": 23937,
+            "stars": 23935,
             "topics": []
           },
           "first_seen": "2026-08-28T21:32:04.465Z"
@@ -81,7 +81,7 @@
             "open_issues": 92,
             "owner": "ionic-team",
             "repo": "ionicons",
-            "stars": 18274,
+            "stars": 18273,
             "topics": [
               "icon-pack",
               "icons",
@@ -138,7 +138,7 @@
             "open_issues": 506,
             "owner": "twbs",
             "repo": "icons",
-            "stars": 8197,
+            "stars": 8200,
             "topics": [
               "bootstrap",
               "font",
@@ -167,7 +167,7 @@
             "open_issues": 159,
             "owner": "iconoir-icons",
             "repo": "iconoir",
-            "stars": 4711,
+            "stars": 4718,
             "topics": [
               "css",
               "figma",
@@ -209,7 +209,7 @@
             "open_issues": 0,
             "owner": "halfmage",
             "repo": "pixelarticons",
-            "stars": 915,
+            "stars": 916,
             "topics": [
               "icons",
               "iconset",
@@ -265,7 +265,7 @@
             "open_issues": 12,
             "owner": "0xa3k5",
             "repo": "web3icons",
-            "stars": 299,
+            "stars": 300,
             "topics": [
               "blockchain",
               "chain",
@@ -374,7 +374,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:24:30.696Z",
+    "last_updated": "2026-12-02T09:30:25.327Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of some super-useful but not-so-popular websites which offer FREE downloadables like images, vectors, videos, music, templates etc.",
