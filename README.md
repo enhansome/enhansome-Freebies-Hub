@@ -66,18 +66,18 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 
 ## FREE Vectors 🎨
 
-* [Simpleicons](https://simpleicons.org/) - FREE Icons ([Open Source](https://github.com/simple-icons/simple-icons) ⭐ 26,315 | 🐛 1,051 | 🌐 JavaScript | 📅 2026-12-01)
-* [Heroicons](https://heroicons.com/) - FREE Icons ([Open Source](https://github.com/tailwindlabs/heroicons) ⭐ 23,935 | 🐛 6 | 🌐 JavaScript | 📅 2026-05-12)
-* [Ionicons](https://ionic.io/ionicons) - FREE Icons ([Open Source](https://github.com/ionic-team/ionicons) ⭐ 18,273 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-19)
-* [SuperTinyIcons](https://github.com/edent/SuperTinyIcons) ⭐ 15,448 | 🐛 35 | 🌐 Python | 📅 2026-05-18 - FREE Miniscule SVG Icons of Websites & Apps
-* [Bootstrap Icons](https://icons.getbootstrap.com/) - FREE Icons ([Open Source](https://github.com/twbs/icons) ⭐ 8,200 | 🐛 506 | 🌐 Astro | 📅 2026-11-23)
-* [Iconoir](https://iconoir.com/) - FREE Icons ([Open Source](https://github.com/lucaburgio/iconoir) ⭐ 4,718 | 🐛 159 | 🌐 TypeScript | 📅 2026-11-21)
-* [Pixelarticons](https://pixelarticons.com/) - FREE Icons ([Open Source](https://github.com/halfmage/pixelarticons) ⭐ 916 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-06)
-* [Pattern Monster](https://pattern.monster/) - FREE SVG Patterns ([Open Source](https://github.com/catchspider2002/svelte-svg-patterns) ⭐ 755 | 🐛 17 | 🌐 Svelte | 📅 2024-09-11)
-* [web3icons](https://tokenicons.io/) - FREE Icons ([Open Source](https://github.com/0xa3k5/web3icons) ⭐ 300 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-30)
+* [Simpleicons](https://simpleicons.org/) - FREE Icons ([Open Source](https://github.com/simple-icons/simple-icons) ⭐ 26,454 | 🐛 1,061 | 🌐 JavaScript | 📅 2027-01-01)
+* [Heroicons](https://heroicons.com/) - FREE Icons ([Open Source](https://github.com/tailwindlabs/heroicons) ⭐ 23,995 | 🐛 6 | 🌐 JavaScript | 📅 2026-05-12)
+* [Ionicons](https://ionic.io/ionicons) - FREE Icons ([Open Source](https://github.com/ionic-team/ionicons) ⭐ 18,311 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-19)
+* [SuperTinyIcons](https://github.com/edent/SuperTinyIcons) ⭐ 15,452 | 🐛 35 | 🌐 Python | 📅 2026-05-18 - FREE Miniscule SVG Icons of Websites & Apps
+* [Bootstrap Icons](https://icons.getbootstrap.com/) - FREE Icons ([Open Source](https://github.com/twbs/icons) ⭐ 8,210 | 🐛 510 | 🌐 Astro | 📅 2026-12-07)
+* [Iconoir](https://iconoir.com/) - FREE Icons ([Open Source](https://github.com/lucaburgio/iconoir) ⭐ 4,782 | 🐛 169 | 🌐 TypeScript | 📅 2026-12-17)
+* [Pixelarticons](https://pixelarticons.com/) - FREE Icons ([Open Source](https://github.com/halfmage/pixelarticons) ⭐ 928 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-06)
+* [Pattern Monster](https://pattern.monster/) - FREE SVG Patterns ([Open Source](https://github.com/catchspider2002/svelte-svg-patterns) ⭐ 762 | 🐛 17 | 🌐 Svelte | 📅 2024-09-11)
+* [web3icons](https://tokenicons.io/) - FREE Icons ([Open Source](https://github.com/0xa3k5/web3icons) ⭐ 304 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-23)
 * [awsicons](https://awsicons.dev/) - FREE Icons ([Open Source](https://github.com/boyney123/awsicons) ⭐ 200 | 🐛 6 | 🌐 CSS | 📅 2023-10-23)
-* [Majesticons](https://majesticons.com/) - FREE Icons ([Open Source](https://github.com/halfmage/majesticons) ⭐ 191 | 🐛 0 | 📅 2026-07-12)
-* [picon](https://yne.fr/picon/) - FREE Icons ([Open Source](https://github.com/yne/picon) ⭐ 29 | 🐛 0 | 🌐 HTML | 📅 2024-05-01)
+* [Majesticons](https://majesticons.com/) - FREE Icons ([Open Source](https://github.com/halfmage/majesticons) ⭐ 193 | 🐛 0 | 📅 2026-07-12)
+* [picon](https://yne.fr/picon/) - FREE Icons ([Open Source](https://github.com/yne/picon) ⭐ 30 | 🐛 0 | 🌐 HTML | 📅 2024-05-01)
 * [Open Peeps](https://www.openpeeps.com/) - FREE Hand-drawn Vector Library
 * [Illustrations](https://illlustrations.co/) - FREE Kit with 100 Vectors
 * [DrawKit](https://www.drawkit.io/) - Some illustrations are FREE
@@ -126,6 +126,8 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 * [UI Kits](https://www.pixeltrue.com/free-ui-kits) - FREE UI Kits
 * [8B Templates](https://8b.com/templates/) - FREE One-Page HTML Website Templates for Local Businesses (MIT)
 * [APPLORE iPhone Mockup](https://applore.app/iphone-mockup) - FREE iPhone Mockup Generator (No Sign-up, No Watermark)
+* [UKD Store Free Templates](https://store.usmankhairdin.com/collections/free-templates/) - FREE One-Page HTML/CSS/JS Website Templates with Live Demos (MIT)
+* [AppScreen](https://appscreen.pro) - FREE App Store & Google Play Screenshot Editor with iPhone and Android Device Frames, Captions and Backgrounds (No Sign-up)
 
 ## FREE Videos 📽
 
@@ -173,6 +175,8 @@ An attempt to list out some super-useful but not-so-popular websites that offer 
 * [Coloring Fun](https://www.coloringfun.io/) - Coloring pages, color-by-number & dot-to-dot sheets
 * [Coloring Pages Story](https://coloringpagestory.com/) - Printable coloring and drawing activities
 * [Coloring Sunny](https://coloringsunny.com/) - Coloring resource for children, families, teachers, and adults (account required for more than 2 downloads)
+* [Printable Calendar](https://bestlatestapps.com/tools/printable-calendar/) - Monthly and yearly calendars to print or save as PDF, with week numbers, holidays and moon phases
+* [Notebook Generator](https://www.notebookgenerator.com/en/) - Printable graph, dot grid, lined and handwriting paper, planners and calendars in any paper size (no sign-up)
 
 ### Credits 😍
 
@@ -192,4 +196,4 @@ I don't own any of these websites, and I'll not be liable for any damage you get
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
